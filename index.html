@@ -211,6 +211,36 @@ footer{
     padding:25px;
 }
 
+.disclaimer-container{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:30px;
+}
+
+.disclaimer-column{
+    width:45%;
+    text-align:left;
+}
+
+.disclaimer-ar{
+    text-align:right;
+    direction:rtl;
+}
+
+.disclaimer-divider{
+    width:1px;
+    background:white;
+    min-height:140px;
+}
+
+.disclaimer-title{
+    font-weight:bold;
+    margin-bottom:15px;
+    text-align:center;
+}
+
 @media(max-width:768px){
 
 .hero h1{
@@ -728,7 +758,47 @@ Please submit your complaint, inquiry or suggestion through the online form.
 </section>
 
 <footer>
-<p>© 2026 Hyundai Engineering & Construction | Iraq Common Seawater Supply Project</p>
+
+<p>
+© 2026 Hyundai Engineering & Construction | Iraq Common Seawater Supply Project
+</p>
+
+<div class="disclaimer-container">
+
+    <div class="disclaimer-column">
+
+        <div class="disclaimer-title">
+            DISCLAIMER
+        </div>
+
+        <p>
+            Information on this website is provided for general information purposes only.
+            Project details may change without notice and do not constitute contractual,
+            employment, procurement, compensation, or other commitments by Hyundai
+            Engineering & Construction Co., Ltd.
+        </p>
+
+    </div>
+
+    <div class="disclaimer-divider"></div>
+
+    <div class="disclaimer-column disclaimer-ar">
+
+        <div class="disclaimer-title">
+            إخلاء المسؤولية
+        </div>
+
+        <p>
+            المعلومات الواردة في هذا الموقع مقدمة لأغراض المعلومات العامة فقط.
+            قد تتغير تفاصيل المشروع دون إشعار مسبق ولا تشكل أي التزامات تعاقدية
+            أو توظيفية أو مشتريات أو تعويضات أو أي التزامات أخرى من قبل شركة
+            هيونداي للهندسة والإنشاءات المحدودة.
+        </p>
+
+    </div>
+
+</div>
+
 </footer>
 
 </body>
